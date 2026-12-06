@@ -11,17 +11,17 @@ export const DEVELOPER_NAME = "Bhagat Bhutale";
 
 /** 🔗 TODO: replace with your real Google Play listing URL */
 export const PLAY_STORE_URL =
-  "https://play.google.com/store/search?q=NoteFlow%20Notes%20%26%20Notepad&c=apps";
+  "https://play.google.com/store/apps/details?id=com.aistudio.noteflow.qvzrpk";
 
 /** 🔗 Your Product Hunt launch page */
 export const PRODUCT_HUNT_URL = "https://www.producthunt.com/";
 
 /** 🔗 TODO: replace with your real support email (used on the legal pages) */
-export const SUPPORT_EMAIL = "support@noteflow.app";
+export const SUPPORT_EMAIL = "bhagatbhutale400@gmail.com";
 export const CONTACT_EMAIL = SUPPORT_EMAIL;
 
-export const PRIVACY_EFFECTIVE_DATE = "November 1, 2026";
-export const TERMS_EFFECTIVE_DATE = "November 1, 2026";
+export const PRIVACY_EFFECTIVE_DATE = "December 10, 2026";
+export const TERMS_EFFECTIVE_DATE = "December 10, 2026";
 
 export const APP_DESCRIPTION =
   "NoteFlow is a premium, privacy-first offline notes app for Android. Write, color-code, pin and organize your thoughts with a real on-device database — no account, no cloud, no tracking. Instant search & sort, 10 note colors, favorites, archive, live word & character count, and JSON backup & restore.";
