@@ -7,7 +7,7 @@ import { IconCheck, IconRocket } from "./Icons";
 const HIGHLIGHTS = [
   "100% offline",
   "No account needed",
-  "10 note colors",
+  "08 note colors",
   "JSON backup",
 ];
 
@@ -28,7 +28,7 @@ export function Hero() {
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
               </span>
               Live on Google Play
-              <span className="text-slate-400">· v1.0</span>
+              <span className="text-slate-400"></span>
             </span>
           </Reveal>
 

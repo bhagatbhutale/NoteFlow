@@ -7,7 +7,9 @@ import {
   PLAY_STORE_URL,
   PRODUCT_HUNT_URL,
 } from "../config";
-import { IconMail, IconPlayTriangle, IconProductHunt, IconXSocial } from "./Icons";
+import { IconMail, IconPlayTriangle, IconProductHunt, IconXSocial, iconLinkedin} from "./Icons";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faLinkedin , faGithub} from "@fortawesome/free-brands-svg-icons";
 
 const COLUMNS = [
   {
@@ -56,11 +58,14 @@ export function Footer() {
                 alt=""
                 className="h-10 w-10 rounded-xl shadow-sm ring-1 ring-black/5"
               />
-              <span className="font-display text-xl font-bold text-ink">{APP_NAME}</span>
+              <span className="font-display text-xl font-bold text-ink">
+                {APP_NAME}
+              </span>
             </a>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-slate-600">
-              <span className="font-bold text-ink">{APP_FULL_NAME}</span> — {APP_TAGLINE} A
-              premium, privacy-first offline notes app for Android.
+              <span className="font-bold text-ink">{APP_FULL_NAME}</span> —{" "}
+              {APP_TAGLINE} A premium, privacy-first offline notes app for
+              Android.
             </p>
             <div className="mt-5 flex items-center gap-2">
               <a
@@ -97,6 +102,32 @@ export function Footer() {
               >
                 <IconXSocial className="h-3.5 w-3.5" />
               </a>
+              {/* // Me Added  */}
+              <a
+                href={"https://www.linkedin.com/in/bhagat-bhutale"}
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Linkedin"
+                className="grid h-10 w-10 place-items-center rounded-xl bg-cream text-slate-500 transition-all hover:-translate-y-0.5 hover:bg-ink hover:text-white"
+              >
+                <FontAwesomeIcon
+                  icon={faLinkedin}
+                  style={{ color: "rgb(30, 142, 230)" }}
+                />
+              </a>
+              {/* Github  */}
+              <a
+                href={"https://github.com/bhagatbhutale"}
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Github"
+                className="grid h-10 w-10 place-items-center rounded-xl bg-cream text-slate-500 transition-all hover:-translate-y-0.5 hover:bg-ink hover:text-white"
+              >
+                <FontAwesomeIcon
+                  icon={faGithub}
+                  style={{ color: "rgb(30, 142, 230)" }}
+                />
+              </a>
             </div>
           </div>
 
@@ -110,8 +141,14 @@ export function Footer() {
                   <li key={l.label}>
                     <a
                       href={l.href}
-                      target={"external" in l && l.external ? "_blank" : undefined}
-                      rel={"external" in l && l.external ? "noopener noreferrer" : undefined}
+                      target={
+                        "external" in l && l.external ? "_blank" : undefined
+                      }
+                      rel={
+                        "external" in l && l.external
+                          ? "noopener noreferrer"
+                          : undefined
+                      }
                       className="text-sm font-semibold text-slate-500 transition-colors hover:text-orange-600"
                     >
                       {l.label}
@@ -125,12 +162,11 @@ export function Footer() {
 
         <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-ink/10 pt-6 text-xs font-semibold text-slate-400 sm:flex-row">
           <p>
-            © {new Date().getFullYear()} {APP_NAME} · {DEVELOPER_NAME}
+            © {new Date().getFullYear()} {APP_NAME} ❤️ · {DEVELOPER_NAME}
           </p>
-          <p className="text-center sm:text-right">
-            An independent app · Not affiliated with Google or Product Hunt · Made with ❤️
-            in India
-          </p>
+          {/* <p className="text-center sm:text-right">
+            Made with ❤️ SoftWork Axpress. All rights reserved. <br />
+          </p> */}
         </div>
       </div>
     </footer>
