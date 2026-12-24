@@ -20,8 +20,8 @@ export const PRODUCT_HUNT_URL = "https://www.producthunt.com/";
 export const SUPPORT_EMAIL = "bhagatbhutale400@gmail.com";
 export const CONTACT_EMAIL = SUPPORT_EMAIL;
 
-export const PRIVACY_EFFECTIVE_DATE = "December 10, 2026";
-export const TERMS_EFFECTIVE_DATE = "December 10, 2026";
+export const PRIVACY_EFFECTIVE_DATE = "December 23, 2026";
+export const TERMS_EFFECTIVE_DATE = "December 23, 2026";
 
 export const APP_DESCRIPTION =
   "NoteFlow is a premium, privacy-first offline notes app for Android. Write, color-code, pin and organize your thoughts with a real on-device database — no account, no cloud, no tracking. Instant search & sort, 10 note colors, favorites, archive, live word & character count, and JSON backup & restore.";
